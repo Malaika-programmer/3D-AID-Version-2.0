@@ -211,19 +211,8 @@ export const Customize = () => {
               onRoomSelect={setSelectedRoom}
             />
             
-            {/* Grid */}
-            <Grid
-              args={[50, 50]}
-              cellSize={1}
-              cellThickness={0.5}
-              cellColor="#334155"
-              sectionSize={5}
-              sectionThickness={1}
-              sectionColor="#475569"
-              fadeDistance={50}
-              fadeStrength={1}
-              position={[0, 0, 0]}
-            />
+            {/* Ground Grid */}
+            <gridHelper args={[50, 50, '#475569', '#334155']} position={[0, 0, 0]} />
             
             {/* Controls */}
             <OrbitControls
