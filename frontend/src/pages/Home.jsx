@@ -77,7 +77,7 @@ export const Home = () => {
           >
             <div className="bg-gradient-to-b from-slate-800/50 to-slate-900/50 backdrop-blur-xl rounded-2xl border border-slate-700/50 p-8 shadow-2xl">
               <div className="aspect-video bg-slate-950/50 rounded-xl flex items-center justify-center border border-slate-700/50">
-                <Cube className="w-24 h-24 text-amber-500/40" />
+                <Box className="w-24 h-24 text-amber-500/40" />
               </div>
             </div>
           </motion.div>
