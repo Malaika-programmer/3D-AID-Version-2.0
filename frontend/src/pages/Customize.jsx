@@ -324,14 +324,6 @@ const Room3D = ({ room, onClick }) => {
         emissive={hovered ? room.color : '#000000'}
         emissiveIntensity={hovered ? 0.2 : 0}
       />
-      
-      {hovered && (
-        <Html center>
-          <div className="bg-slate-900 text-white px-3 py-1 rounded text-xs whitespace-nowrap pointer-events-none">
-            {room.name}
-          </div>
-        </Html>
-      )}
     </mesh>
   );
 };
