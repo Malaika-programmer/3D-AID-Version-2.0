@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import { Navbar } from '../components/Navbar';
 import { Footer } from '../components/Footer';
-import { Sparkles, Cube, Download, Palette, ArrowRight, Zap, Layers, MousePointer } from 'lucide-react';
+import { Sparkles, Box, Download, Palette, ArrowRight, Zap, Layers, MousePointer } from 'lucide-react';
 import { Button } from '../components/ui/button';
 
 export const Home = () => {
