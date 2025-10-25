@@ -212,7 +212,7 @@ export const Customize = () => {
             />
             
             {/* Ground Grid */}
-            <gridHelper args={[50, 50, '#475569', '#334155']} position={[0, 0, 0]} />
+            <primitive object={new THREE.GridHelper(50, 50, '#475569', '#334155')} position={[0, 0, 0]} />
             
             {/* Controls */}
             <OrbitControls
